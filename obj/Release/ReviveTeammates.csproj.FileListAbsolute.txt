@@ -1,0 +1,6 @@
+D:\Projects\Mods\ReviveTeammates\bin\Release\ReviveTeammates.dll
+D:\Projects\Mods\ReviveTeammates\bin\Release\ReviveTeammates.pdb
+D:\Projects\Mods\ReviveTeammates\obj\Release\ReviveTeammates.csproj.AssemblyReference.cache
+D:\Projects\Mods\ReviveTeammates\obj\Release\ReviveTeammates.csproj.CoreCompileInputs.cache
+D:\Projects\Mods\ReviveTeammates\obj\Release\ReviveTeammates.dll
+D:\Projects\Mods\ReviveTeammates\obj\Release\ReviveTeammates.pdb
